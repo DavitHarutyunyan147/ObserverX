@@ -1,4 +1,4 @@
-# observerX_ai
+# ObserverX
 
 A self-hosted, web-based platform for chatting with the
 [**0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF**](https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF)
