@@ -1,5 +1,10 @@
 # ObserverX
 
+<p align="center">
+  <img src="assets/observerx-architecture.svg" alt="ObserverX project overview" width="100%" />
+</p>
+
+
 A self-hosted, web-based platform for chatting with the
 [**0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF**](https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF)
 model. Users can send **text**, **files**, **audio**, and **images** from a
